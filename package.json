@@ -1,0 +1,13 @@
+{
+  "name": "avis-cash-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "googleapis": "^172.0.0",
+    "pdf-parse": "^2.4.5"
+  }
+}
